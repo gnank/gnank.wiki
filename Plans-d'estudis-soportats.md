@@ -31,6 +31,6 @@ De la [API del Racó](https://raco.fib.upc.edu/oauth/gestio-api/api.jsp):
 documentat a la API però funciona per al _Màster en Enginyeria Informàtica_, i els codis `MC`, `MIA`, `CANS` i `EMDC` ja no funcionen perquè els màsters corresponents ja no s'imparteixen.
 
 En cas que hi hagi un nou màster / pla d'estudis que no estigui incorporat al Gnank, feu-m'ho saber
-afegint un ticket a l'apartat [**Issues**](https://github.com/mcornella/gnank/issues) — o també el podeu afegir vosaltres mateixos a la variable `_codiscarrera` de l'arxiu [`src/gui.py`](https://github.com/mcornella/gnank/blob/master/src/gui.py#L337-L348).
+afegint un ticket a l'apartat [**Issues**](https://github.com/mcornella/gnank/issues) — o també el podeu afegir vosaltres mateixos a la variable `CARRERES` de l'arxiu [`src/dades.py`](https://github.com/mcornella/gnank/blob/master/src/dades.py#L23).
 
-La informació actualitzada dels màsters impartits es troba a http://www.fib.upc.edu/fib/masters.html
+La informació actualitzada dels màsters impartits es pot trobar a http://www.fib.upc.edu/fib/masters.html
