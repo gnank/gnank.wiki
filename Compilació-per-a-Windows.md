@@ -10,7 +10,8 @@
 
 ### Procés de compilació:
 
-> **ATENCIÓ:** assegurar-se que python.exe és al PATH (l'instal·lador de python ofereix
+> **ATENCIÓ:** assegurar-se que python.exe és al PATH. L'instal·lador de python inclou l'opció
+> d'afegir-lo al PATH.
 
 1. Amb el mòdul py2exe es crea un executable del programa i tots els fitxers
    necessaris per executar-lo. Per fer-ho, des de la carpeta principal del projecte,
