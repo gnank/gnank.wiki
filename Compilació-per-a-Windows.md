@@ -37,4 +37,4 @@
    contingut a la carpeta `dist`.
 
 4. Empaquetar la carpeta `dist` en un sol executable mitjançant NSIS i l'script
-   de configuració `gnank.nsi` de la carpeta [paquets/win32](paquets/win32).
+   de configuració `gnank.nsi` de la carpeta [paquets/win32](/paquets/win32).
