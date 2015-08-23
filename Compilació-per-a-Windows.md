@@ -6,7 +6,8 @@
 
  * Instal·lar [py2exe](http://sourceforge.net/projects/py2exe/files/py2exe/).
 
- * Descarregar i extreure [GTK+ (all-in-one bundle)](http://www.gtk.org/download/win32.php).
+ * Descarregar i extreure [GTK+ (all-in-one bundle)](http://www.gtk.org/download/win32.php)
+   o utilitzar la [versió reduïda per al Gnank](#) (veure punt 2).
 
 ### Procés de compilació:
 
@@ -32,6 +33,10 @@
    - share/locale/{ca,en,es}
 
    **El _contingut_ de la carpeta `bin/` s'ha de copiar directament a `dist`.**
+
+   **ALTERNATIVAMENT:** utilitzar la versió reduïda de la llibreria amb només els
+   fitxers estrictament necessaris per al Gnank: extreure el contingut dins la
+   carpeta `dist`, sobreescrivint arxius si és necessari.
 
 3. Si tot ha anat bé, podrem executar el gnank des de l'executable **gnank.exe**
    contingut a la carpeta `dist`.
