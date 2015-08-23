@@ -7,7 +7,7 @@
  * Instal·lar [py2exe](http://sourceforge.net/projects/py2exe/files/py2exe/).
 
  * Descarregar i extreure [GTK+ (all-in-one bundle)](http://www.gtk.org/download/win32.php)
-   o utilitzar la [versió reduïda per al Gnank](#) (veure punt 2).
+   o utilitzar la [versió reduïda per al Gnank](gtk2-buildset.7z) (veure punt 2).
 
 ### Procés de compilació:
 
