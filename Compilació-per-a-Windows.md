@@ -27,10 +27,10 @@
    fer-ho, anirem a la carpeta on hem extret GTK+ i copiarem les següents
    carpetes a `dist`:
 
-   - bin/
-   - etc/
-   - lib/gtk-2.0/
-   - share/locale/{ca,en,es}
+   - `bin/`
+   - `etc/`
+   - `lib/gtk-2.0/`
+   - `share/locale/{ca,en,es}`
 
    **El _contingut_ de la carpeta `bin/` s'ha de copiar directament a `dist`.**
 
