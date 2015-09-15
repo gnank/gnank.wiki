@@ -17,17 +17,17 @@ De la [API del Racó](https://raco.fib.upc.edu/oauth/gestio-api/api.jsp):
 
 |  Codi   | Pla d'estudis                                                             |
 |---------|---------------------------------------------------------------------------|
-| _GRAU_  | Grau en Enginyeria Informàtica                                            |
-| _MEI_   | Màster en Enginyeria Informàtica                                          |
-| _MAI_   | Master in Artificial Intelligence                                         |
-| _MIRI_  | Master in Innovation and Research in Informatics                          |
-| _IT4BI_ | Erasmus Mundus Master in Information Technology for Business Intelligence |
+| `GRAU`  | Grau en Enginyeria Informàtica                                            |
+| `MEI`   | Màster en Enginyeria Informàtica                                          |
+| `MAI`   | Master in Artificial Intelligence                                         |
+| `MIRI`  | Master in Innovation and Research in Informatics                          |
+| `IT4BI` | Erasmus Mundus Master in Information Technology for Business Intelligence |
 | **En procés d'extinció**                                                            |
-| _EI03_  | Eng. Informàtica Superior (pla 2003)                                      |
-| _ETS03_ | Eng. Tècnica de Sistemes (pla 2003)                                       |
-| _ETG03_ | Eng. Tècnica de Gestió (pla 2003)                                         |
+| `EI03`  | Enginyeria Informàtica Superior (pla 2003)                                |
+| `ETG03` | Enginyeria Tècnica de Gestió (pla 2003)                                   |
+| `ETS03` | Enginyeria Tècnica de Sistemes (pla 2003)                                 |
 
 En cas que hi hagi un nou màster / pla d'estudis que no estigui incorporat al Gnank, feu-m'ho saber
 afegint un ticket a l'apartat [**Issues**](https://github.com/mcornella/gnank/issues) — o també el podeu afegir vosaltres mateixos a la variable `CARRERES` de l'arxiu [`src/dades.py`](https://github.com/mcornella/gnank/blob/master/src/dades.py#L23).
 
-La informació actualitzada dels màsters impartits es pot trobar a http://www.fib.upc.edu/fib/masters.html
+La informació actualitzada dels màsters impartits es pot trobar a [Màsters – Facultat d'Informàtica de Barcelona](http://www.fib.upc.edu/fib/masters.html).
