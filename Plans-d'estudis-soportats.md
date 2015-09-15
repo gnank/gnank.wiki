@@ -8,7 +8,7 @@ De la [API del Racó](https://raco.fib.upc.edu/oauth/gestio-api/api.jsp):
 
 > **URL: `/api/horaris/assignatures-titulacio.txt`**
 
-> Retorna les sigles de les assignatures d'una titulació que tenen horari. Els possibles codis son: `MTI GRAU EI03 ETG03 ETS03 MC MIA CANS EMDC`.
+> Retorna les sigles de les assignatures d'una titulació que tenen horari. Els possibles codis son `GRAU`, `MAI`, `MEI`, `MIRI`, `DKDM`, `IT4BI` i els màster i enginyeries a extingir (`EI03`, `ETG03`, `ETS03`, `MC06`, `MC09`, `MIA06`, `MIA09`, `MTI06`, `MTI09`).
 
 > Exemple: https://raco.fib.upc.edu/api/horaris/assignatures-titulacio.txt?codi=GRAU
 
@@ -26,9 +26,6 @@ De la [API del Racó](https://raco.fib.upc.edu/oauth/gestio-api/api.jsp):
 | _MAI_   | Master in Artificial Intelligence                                         |
 | _MIRI_  | Master in Innovation and Research in Informatics                          |
 | _IT4BI_ | Erasmus Mundus Master in Information Technology for Business Intelligence |
-
-**NOTA: la documentació de la API del Racó és obsoleta.** Per exemple, el codi `MEI` no es troba
-documentat a la API però funciona per al _Màster en Enginyeria Informàtica_, i els codis `MC`, `MIA`, `CANS` i `EMDC` ja no funcionen perquè els màsters corresponents ja no s'imparteixen.
 
 En cas que hi hagi un nou màster / pla d'estudis que no estigui incorporat al Gnank, feu-m'ho saber
 afegint un ticket a l'apartat [**Issues**](https://github.com/mcornella/gnank/issues) — o també el podeu afegir vosaltres mateixos a la variable `CARRERES` de l'arxiu [`src/dades.py`](https://github.com/mcornella/gnank/blob/master/src/dades.py#L23).
