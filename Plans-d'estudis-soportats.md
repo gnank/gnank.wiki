@@ -1,5 +1,3 @@
-# Plans d'estudis soportats
-
 Per consultar les assignatures de cada pla d'estudis es fan servir uns codis que identifiquen el
 pla d'estudis en qüestió. El Gnank només soporta els plans d'estudis pels quals hi hagi un codi
 disponible.
