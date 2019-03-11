@@ -8,13 +8,13 @@
  3. Instal·lar les dependències:
 
     ```
-    pacman -S mingw-w64-x86_64-gtk3 mingw-w64-x86_64-python3{,-gobject,-pip}
+    pacman -S mingw-w64-x86_64-toolchain mingw-w64-x86_64-gtk3 mingw-w64-x86_64-python3{,-gobject,-pip}
     ```
 
     1. Si volem utilitzar la versió de 32 bits, canviar `x86_64` per `i686`, la versió equivalent de MINGW32:
  
        ```
-       pacman -S mingw-w64-i686-gtk3 mingw-w64-i686-python3{,-gobject,-pip}
+       pacman -S mingw-w64-i686-toolchain mingw-w64-i686-gtk3 mingw-w64-i686-python3{,-gobject,-pip}
        ```
 
  4. Instal·lar [cx_Freeze](https://cx-freeze.readthedocs.io/en/latest/): `pip3 install cx_Freeze`.
