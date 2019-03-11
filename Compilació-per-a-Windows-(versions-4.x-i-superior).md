@@ -5,9 +5,17 @@
  2. Actualitzar MSYS2: executar `pacman -Syuu` fins que acabi d'instal·lar, reiniciar el
     terminal i tornar a executar la mateixa comanda fins que ja no instal·li més actualitzacions.
 
- 3. Instal·lar les dependències: `pacman -S mingw-w64-x86_64-gtk3 mingw-w64-x86_64-python3{,-gobject,-pip}`.
+ 3. Instal·lar les dependències:
 
-    i) Si volem utilitzar la versió de 32 bits, canviar els paquets per la versió equivalent de MINGW32.
+    ```
+    pacman -S mingw-w64-x86_64-gtk3 mingw-w64-x86_64-python3{,-gobject,-pip}
+    ```
+
+    1. Si volem utilitzar la versió de 32 bits, canviar `x86_64` per `i686`, la versió equivalent de MINGW32:
+ 
+       ```
+       pacman -S mingw-w64-i686-gtk3 mingw-w64-i686-python3{,-gobject,-pip}
+       ```
 
  4. Instal·lar [cx_Freeze](https://cx-freeze.readthedocs.io/en/latest/): `pip3 install cx_Freeze`.
 
